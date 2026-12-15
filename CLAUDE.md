@@ -1,4 +1,4 @@
-# Brick Breaker AI CLUB
+# Brick Breaker
 
 See `AGENTS.md` for the project brief, stack and conventions.
 

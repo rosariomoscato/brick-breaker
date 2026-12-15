@@ -1,4 +1,4 @@
-# Brick Breaker AI CLUB
+# Brick Breaker
 
 A small, complete bilingual Breakout-style browser game. The root route is the game; score and lives are held only in memory. No accounts, database, external analytics or background jobs.
 
