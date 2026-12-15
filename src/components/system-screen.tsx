@@ -33,7 +33,7 @@ export function SystemScreen() {
   return (
     <main className="mx-auto flex min-h-screen w-full max-w-[var(--content-width)] flex-col px-4 py-8 sm:px-8 sm:py-12">
       <header className="flex items-center justify-between border-b border-border pb-5">
-        <Link href="/" className="font-heading text-[length:var(--text-arcade-label)] sm:text-xs">{t.title.toUpperCase()}</Link>
+        <Link href="/" className="font-heading text-[length:var(--text-arcade-label)] text-balance sm:text-xs">{t.title.toUpperCase()}</Link>
         <Button variant="outline" size="sm" onClick={() => setLocale(locale === "it" ? "en" : "it")} aria-label={`${t.languageLabel}: ${locale.toUpperCase()}. ${t.alternateLanguage}`}>{locale.toUpperCase()} / {locale === "it" ? "EN" : "IT"}</Button>
       </header>
       <div className="flex flex-1 flex-col justify-center gap-8 py-12">

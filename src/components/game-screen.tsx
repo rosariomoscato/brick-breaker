@@ -19,7 +19,7 @@ export function GameScreen() {
       <header className="flex items-center justify-between gap-4 border-b border-border pb-5">
         <div className="flex items-center gap-3">
           <span aria-hidden="true" className="grid grid-cols-2 gap-1"><i className="size-2.5 bg-brick-red" /><i className="size-2.5 bg-brick-orange" /><i className="size-2.5 bg-brick-yellow" /><i className="size-2.5 bg-brick-blue" /></span>
-          <span className="font-heading text-[length:var(--text-arcade-label)] tracking-tight sm:text-xs">{t.title.toUpperCase()}</span>
+          <span className="font-heading text-[length:var(--text-arcade-label)] tracking-tight text-balance sm:text-xs">{t.title.toUpperCase()}</span>
         </div>
         <Button variant="outline" size="sm" onClick={() => setLocale(locale === "it" ? "en" : "it")} aria-label={`${t.languageLabel}: ${locale.toUpperCase()}. ${t.alternateLanguage}`}>
           {locale.toUpperCase()} <span aria-hidden="true" className="text-muted-foreground">/</span> {locale === "it" ? "EN" : "IT"}
@@ -29,7 +29,7 @@ export function GameScreen() {
       <div className="flex flex-1 flex-col justify-center gap-7 py-8 sm:gap-9 sm:py-12">
         <div className="flex flex-col gap-4">
           <div className="flex items-center gap-3 text-xs tracking-[0.2em] text-primary"><span aria-hidden="true" className="h-px w-8 bg-primary" />{t.eyebrow}</div>
-          <h1 className="font-heading text-[length:var(--text-arcade-hero)] leading-[1.5] tracking-tight">{t.title}</h1>
+          <h1 className="font-heading text-[length:var(--text-arcade-hero)] leading-[1.5] tracking-tight text-balance">{t.title}</h1>
           <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">{t.tagline}</p>
         </div>
 
