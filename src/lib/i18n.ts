@@ -2,7 +2,7 @@ export type Locale = "it" | "en";
 
 export const translations = {
   it: {
-    title: "Brick Breaker",
+    title: "Brick Breaker AI CLUB",
     tagline: "Un classico arcade. Una pallina. Tutti i mattoni.",
     eyebrow: "01 / SALA GIOCHI",
     score: "PUNTEGGIO",
@@ -45,12 +45,12 @@ export const translations = {
     systemActivity: "Attività in background",
     systemActivityValue: "Nessuna: il gioco si ferma quando lasci la pagina",
     back: "Torna al gioco",
-    canvasLabel: "Campo di gioco Brick Breaker",
+    canvasLabel: "Campo di gioco Brick Breaker AI CLUB",
     languageLabel: "Lingua",
     alternateLanguage: "English",
   },
   en: {
-    title: "Brick Breaker",
+    title: "Brick Breaker AI CLUB",
     tagline: "An arcade classic. One ball. Every brick.",
     eyebrow: "01 / THE ARCADE",
     score: "SCORE",
@@ -93,7 +93,7 @@ export const translations = {
     systemActivity: "Background activity",
     systemActivityValue: "None: the game stops when you leave the page",
     back: "Back to the game",
-    canvasLabel: "Brick Breaker game board",
+    canvasLabel: "Brick Breaker AI CLUB game board",
     languageLabel: "Language",
     alternateLanguage: "Italiano",
   },

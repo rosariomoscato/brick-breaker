@@ -1,6 +1,6 @@
-# Brick Breaker
+# Brick Breaker AI CLUB
 
-![Schermata di Brick Breaker](public/brick-breaker.png)
+![Schermata di Brick Breaker AI CLUB](public/brick-breaker.png)
 
 Un piccolo gioco arcade ispirato a Breakout: muovi la racchetta, rompi tutti i mattoni e cerca di non esaurire le tre vite. È giocabile da desktop e telefono, in italiano e inglese. Il punteggio resta solo nella memoria del browser: non servono account né database.
 
