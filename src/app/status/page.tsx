@@ -4,7 +4,7 @@ import { translations } from "@/lib/i18n";
 
 export const metadata: Metadata = {
   title: translations.it.systemTitle,
-  description: "Come funziona Brick Breaker AI CLUB nel browser: controlli e stato del gioco.",
+  description: "Come funziona Brick Breaker nel browser: controlli e stato del gioco.",
   alternates: { canonical: "/status" },
 };
 

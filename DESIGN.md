@@ -1,4 +1,4 @@
-# Brick Breaker AI CLUB — design system
+# Brick Breaker — design system
 
 An arcade cabinet translated to a browser: a charcoal frame around a dark playfield, warm ivory controls, and bands of sunset-coloured bricks. The game itself is the hero; no marketing layout or decorative assets compete with it. This direction was agreed with Rosario; the exact colour values, spacing and typography below were chosen in the build.
 
